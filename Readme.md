@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 184 programs: 111 from the lectures, across 21 topics, and 73 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 191 programs: 111 from the lectures, across 21 topics, and 80 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,10 +28,10 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (73 questions)
+**[Assignments](#assignments)** (80 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
-2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (13)
+2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
 3. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
 4. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (3)
 
@@ -246,6 +246,13 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q11: Chewbacca and Number](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q11_Chewbacca_And_Number.java)
 - [Q12: Replace Them All](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q12_Replace_Them_All.java)
 - [Q13: Print Series](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q13_Print_Series.java)
+- [Q14: Simple Input](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q14_Simple_Input.java)
+- [Q15: Print Armstrong Numbers](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q15_Print_ArmsStrongNumbers.java)
+- [Q16: Any Base to Any Base](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q16_Conversion_Any_To_Any.java)
+- [Q17: Boston Numbers](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q17_Boston_Numbers.java)
+- [Q18: Shopping Game](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q18_Shopping_Game.java)
+- [Q19: Odd and Even Back in Delhi](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q19_Odd_And_Even_Back_In_Delhi.java)
+- [Q20: Is Armstrong Number](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q20_Is_ArmsStrong_Number.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
