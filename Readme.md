@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 206 programs: 111 from the lectures, across 21 topics, and 95 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 211 programs: 111 from the lectures, across 21 topics, and 100 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,11 +28,11 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (95 questions)
+**[Assignments](#assignments)** (100 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
-3. [Assignment 3: Arrays](#assignment-3-arrays) (15)
+3. [Assignment 3: Arrays](#assignment-3-arrays) (20)
 4. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
 5. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (3)
 
@@ -272,6 +272,11 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q13: Bubble Sort](src/Assignments/Assignment_3_Arrays/Q13_Array_Bubble_Sort.java)
 - [Q14: Rain Water Trapping](src/Assignments/Assignment_3_Arrays/Q14_Rain_Water_Trapping.java)
 - [Q15: Maximum Sum Path in Two Arrays](src/Assignments/Assignment_3_Arrays/Q15_Maximum_Sum_Path_In_Two_Arrays.java)
+- [Q16: Selection Sort](src/Assignments/Assignment_3_Arrays/Q16_Arrays_Selection_Sort.java)
+- [Q17: Insertion Sort](src/Assignments/Assignment_3_Arrays/Q17_Array_Insertion_Sort.java)
+- [Q18: Maximum Circular Sum](src/Assignments/Assignment_3_Arrays/Q18_Maximum_Circular_Sum.java)
+- [Q19: Product of Array Except Self](src/Assignments/Assignment_3_Arrays/Q19_Product_Of_Array_Except_Self.java)
+- [Q20: Running Sum of Array](src/Assignments/Assignment_3_Arrays/Q20_Running_Sum_Of_Array.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
