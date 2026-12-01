@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 191 programs: 111 from the lectures, across 21 topics, and 80 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 206 programs: 111 from the lectures, across 21 topics, and 95 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,12 +28,13 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (80 questions)
+**[Assignments](#assignments)** (95 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
-3. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
-4. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (3)
+3. [Assignment 3: Arrays](#assignment-3-arrays) (15)
+4. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
+5. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (3)
 
 ## Lecture Topics
 
@@ -253,6 +254,24 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q18: Shopping Game](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q18_Shopping_Game.java)
 - [Q19: Odd and Even Back in Delhi](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q19_Odd_And_Even_Back_In_Delhi.java)
 - [Q20: Is Armstrong Number](src/Assignments/Assignment_2_Number_Systems_And_Data_Types/Q20_Is_ArmsStrong_Number.java)
+
+### Assignment 3: Arrays
+
+- [Q1: Inverse of an Array](src/Assignments/Assignment_3_Arrays/Q1_Inverse_Of_An_Array.java)
+- [Q2: Target Sum Triplets](src/Assignments/Assignment_3_Arrays/Q2_Arrays_Target_Sum_Triplets.java)
+- [Q3: Linear Search](src/Assignments/Assignment_3_Arrays/Q3_Arrays_Linear_Search.java)
+- [Q4: Target Sum Pairs](src/Assignments/Assignment_3_Arrays/Q4_Array_Target_Sum_Pairs.java)
+- [Q5: Max Value in an Array](src/Assignments/Assignment_3_Arrays/Q5_Array_Max_Value_In_Array.java)
+- [Q6: Pair of Roses](src/Assignments/Assignment_3_Arrays/Q6_Pair_Of_Roses.java)
+- [Q7: Help Ramu](src/Assignments/Assignment_3_Arrays/Q7_Help_Ramu.java)
+- [Q8: Alex Goes Shopping](src/Assignments/Assignment_3_Arrays/Q8_Alex_Goes_Shopping.java)
+- [Q9: Reverse an Array](src/Assignments/Assignment_3_Arrays/Q9_Array_Reverse_An_Array.java)
+- [Q10: Squares of a Sorted Array](src/Assignments/Assignment_3_Arrays/Q10_Squares_Of_Sorted_Array.java)
+- [Q11: Sort Just 0s and 1s](src/Assignments/Assignment_3_Arrays/Q11_Sort_Just_0_And_1.java)
+- [Q12: Calculate the Sum](src/Assignments/Assignment_3_Arrays/Q12_Calculate_The_Sum.java)
+- [Q13: Bubble Sort](src/Assignments/Assignment_3_Arrays/Q13_Array_Bubble_Sort.java)
+- [Q14: Rain Water Trapping](src/Assignments/Assignment_3_Arrays/Q14_Rain_Water_Trapping.java)
+- [Q15: Maximum Sum Path in Two Arrays](src/Assignments/Assignment_3_Arrays/Q15_Maximum_Sum_Path_In_Two_Arrays.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
