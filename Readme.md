@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 211 programs: 111 from the lectures, across 21 topics, and 100 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 213 programs: 111 from the lectures, across 21 topics, and 102 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,13 +28,13 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (100 questions)
+**[Assignments](#assignments)** (102 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
-3. [Assignment 3: Arrays](#assignment-3-arrays) (20)
+3. [Assignment 3: Arrays](#assignment-3-arrays) (23)
 4. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
-5. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (3)
+5. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
 
 ## Lecture Topics
 
@@ -277,6 +277,9 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q18: Maximum Circular Sum](src/Assignments/Assignment_3_Arrays/Q18_Maximum_Circular_Sum.java)
 - [Q19: Product of Array Except Self](src/Assignments/Assignment_3_Arrays/Q19_Product_Of_Array_Except_Self.java)
 - [Q20: Running Sum of Array](src/Assignments/Assignment_3_Arrays/Q20_Running_Sum_Of_Array.java)
+- [Q21: Von Neumann Loves Binary](src/Assignments/Assignment_3_Arrays/Q21_Von_Neuman_Loves_Binary.java)
+- [Q22: Majority Element](src/Assignments/Assignment_3_Arrays/Q22_Majority_Element.java)
+- [Q23: Next Permutation](src/Assignments/Assignment_3_Arrays/Q23_Next_Permutation.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
@@ -327,4 +330,3 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 
 1. [Get Maximum Score (LeetCode)](src/Assignment_And_Leetcode_Doubt_Questions/Get_Max_Score_Leetcode.java)
 2. [Help Ramu](src/Assignment_And_Leetcode_Doubt_Questions/Help_Ramu.java)
-3. [Next Permutation](src/Assignment_And_Leetcode_Doubt_Questions/Next_Permutation.java) (in progress)
