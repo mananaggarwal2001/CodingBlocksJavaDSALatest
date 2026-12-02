@@ -23,10 +23,15 @@ public class Q18_Maximum_Circular_Sum {
 
         for (int x : arr) {
             total += x;
-
+            // this is the kadane's algorithm for finding the max sum.
+            // agar curMax + x ki value x se choti hain ya negative hain aur x ki value positive hain toh journey phir x se start hogi aur curMax + x waali value drop ho jaayegi
+            // maxSum me jo value hain wo badi hui toh retain hi rahegi warna curmax agar bada hain toh change ho jaayegi.
             curMax = Math.max(x, curMax + x);
             maxSum = Math.max(maxSum, curMax);
 
+
+            // this is the also the kadane's algorithm for finding the min sum.
+            // same explanation as maxSum.
             curMin = Math.min(x, curMin + x);
             minSum = Math.min(minSum, curMin);
         }
