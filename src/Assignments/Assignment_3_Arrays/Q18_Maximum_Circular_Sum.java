@@ -37,6 +37,7 @@ public class Q18_Maximum_Circular_Sum {
         }
 
         // all negative: wrapping would mean taking nothing, so use plain Kadane
+        // isme circular sum ki value hain wo hain total-minsum ye circular sum return karke de raha hain.
         int answer = (maxSum < 0) ? maxSum : Math.max(maxSum, total - minSum);
         System.out.println(answer);
     }
