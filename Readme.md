@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 213 programs: 111 from the lectures, across 21 topics, and 102 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 219 programs: 111 from the lectures, across 21 topics, and 108 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,13 +28,14 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (102 questions)
+**[Assignments](#assignments)** (108 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
 3. [Assignment 3: Arrays](#assignment-3-arrays) (23)
-4. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
-5. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
+4. [Assignment 4: 2D Arrays and Binary Search](#assignment-4-2d-arrays-and-binary-search) (6)
+5. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
+6. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
 
 ## Lecture Topics
 
@@ -280,6 +281,15 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q21: Von Neumann Loves Binary](src/Assignments/Assignment_3_Arrays/Q21_Von_Neuman_Loves_Binary.java)
 - [Q22: Majority Element](src/Assignments/Assignment_3_Arrays/Q22_Majority_Element.java)
 - [Q23: Next Permutation](src/Assignments/Assignment_3_Arrays/Q23_Next_Permutation.java)
+
+### Assignment 4: 2D Arrays and Binary Search
+
+- [Q1: Wave Print Row Wise](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q1_Arrays_Wave_Print_Row_Wise.java)
+- [Q2: Spiral Print Anti-Clockwise](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q2_Array_Spiral_Print_Anti_Clockwise.java)
+- [Q3: Wave Print Column Wise](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q3_Array_Wave_Print_Column_Wise.java)
+- [Q4: Matrix Search](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q4_Matrix_Search.java)
+- [Q5: Spiral Print Clockwise](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q5_Array_Spiral_Print_Clockwise.java)
+- [Q6: Rotate Image](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q6_Rotate_Image.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
