@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 219 programs: 111 from the lectures, across 21 topics, and 108 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 223 programs: 111 from the lectures, across 21 topics, and 112 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,12 +28,12 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (108 questions)
+**[Assignments](#assignments)** (112 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
 3. [Assignment 3: Arrays](#assignment-3-arrays) (23)
-4. [Assignment 4: 2D Arrays and Binary Search](#assignment-4-2d-arrays-and-binary-search) (6)
+4. [Assignment 4: 2D Arrays and Binary Search](#assignment-4-2d-arrays-and-binary-search) (10)
 5. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
 6. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
 
@@ -290,6 +290,10 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q4: Matrix Search](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q4_Matrix_Search.java)
 - [Q5: Spiral Print Clockwise](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q5_Array_Spiral_Print_Clockwise.java)
 - [Q6: Rotate Image](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q6_Rotate_Image.java)
+- [Q7: Piyush and Magical Park](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q7_Piyush_And_Magical_Park.java)
+- [Q8: Transpose of a Square Matrix](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q8_Transpose_Of_Square_Matrix.java)
+- [Q9: Rowwise Sort Matrix](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q9_Rowwise_Sort_Matrix.java)
+- [Q10: Mummy's Motivational Speech](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q10_Mummy_motivational_speech.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
