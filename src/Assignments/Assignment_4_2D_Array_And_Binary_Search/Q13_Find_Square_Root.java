@@ -19,7 +19,7 @@ public class Q13_Find_Square_Root {
                 finalAns = mid; // problem of range will occur in this problem so take care of this.
                 low = mid + 1;
             } else {
-                low = mid + 1;
+                high = mid - 1;
             }
         }
         System.out.println(finalAns);
