@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 238 programs: 111 from the lectures, across 21 topics, and 127 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 243 programs: 111 from the lectures, across 21 topics, and 132 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,13 +28,13 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (127 questions)
+**[Assignments](#assignments)** (132 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
 3. [Assignment 3: Arrays](#assignment-3-arrays) (23)
 4. [Assignment 4: 2D Arrays and Binary Search](#assignment-4-2d-arrays-and-binary-search) (19)
-5. [Assignment 5: Strings](#assignment-5-strings) (6)
+5. [Assignment 5: Strings](#assignment-5-strings) (11)
 6. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
 7. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
 
@@ -313,6 +313,11 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q4: Toggle Case](src/Assignments/Assignment_5_Strings/Q4_String_Toggle_Case.java)
 - [Q5: Odd Even Character](src/Assignments/Assignment_5_Strings/Q5_String_Odd_Even_Character.java)
 - [Q6: String Compression (without single counts)](src/Assignments/Assignment_5_Strings/Q6_String_String_Compression.java)
+- [Q7: Difference in ASCII Codes](src/Assignments/Assignment_5_Strings/Q7_Strings_Difference_In_Ascii_Codes.java)
+- [Q8: Playing With Good Strings](src/Assignments/Assignment_5_Strings/Q8_Playing_With_Good_Strings.java)
+- [Q9: Form Biggest Number](src/Assignments/Assignment_5_Strings/Q9_Form_Biggest_Number.java)
+- [Q10: Remove Duplicates](src/Assignments/Assignment_5_Strings/Q10_Strings_Remove_Duplicates.java)
+- [Q11: Is Palindrome](src/Assignments/Assignment_5_Strings/Q11_String_Is_Palindrome.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
