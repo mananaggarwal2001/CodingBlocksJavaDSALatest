@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 232 programs: 111 from the lectures, across 21 topics, and 121 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 235 programs: 111 from the lectures, across 21 topics, and 124 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,14 +28,15 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (121 questions)
+**[Assignments](#assignments)** (124 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
 3. [Assignment 3: Arrays](#assignment-3-arrays) (23)
 4. [Assignment 4: 2D Arrays and Binary Search](#assignment-4-2d-arrays-and-binary-search) (19)
-5. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
-6. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
+5. [Assignment 5: Strings](#assignment-5-strings) (3)
+6. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
+7. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
 
 ## Lecture Topics
 
@@ -303,6 +304,12 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q17: Column With Maximum Sum in a Matrix](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q17_Column_With_Maximum_Sum_In_Matrix.java)
 - [Q18: A Boolean Matrix](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q18_A_Boolean_Matrix.java)
 - [Q19: Print Upper Triangular Matrix](src/Assignments/Assignment_4_2D_Array_And_Binary_Search/Q19_Print_Upper_Triangular_Matrix.java)
+
+### Assignment 5: Strings
+
+- [Q1: Can You Read This](src/Assignments/Assignment_5_Strings/Q1_Can_You_Read_This.java)
+- [Q2: Finding CB Numbers](src/Assignments/Assignment_5_Strings/Q2_Finding_CB_Numbers.java)
+- [Q3: String Compression](src/Assignments/Assignment_5_Strings/Q3_String_Compression.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
