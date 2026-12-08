@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 235 programs: 111 from the lectures, across 21 topics, and 124 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 238 programs: 111 from the lectures, across 21 topics, and 127 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,13 +28,13 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (124 questions)
+**[Assignments](#assignments)** (127 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
 3. [Assignment 3: Arrays](#assignment-3-arrays) (23)
 4. [Assignment 4: 2D Arrays and Binary Search](#assignment-4-2d-arrays-and-binary-search) (19)
-5. [Assignment 5: Strings](#assignment-5-strings) (3)
+5. [Assignment 5: Strings](#assignment-5-strings) (6)
 6. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
 7. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
 
@@ -310,6 +310,9 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q1: Can You Read This](src/Assignments/Assignment_5_Strings/Q1_Can_You_Read_This.java)
 - [Q2: Finding CB Numbers](src/Assignments/Assignment_5_Strings/Q2_Finding_CB_Numbers.java)
 - [Q3: String Compression](src/Assignments/Assignment_5_Strings/Q3_String_Compression.java)
+- [Q4: Toggle Case](src/Assignments/Assignment_5_Strings/Q4_String_Toggle_Case.java)
+- [Q5: Odd Even Character](src/Assignments/Assignment_5_Strings/Q5_String_Odd_Even_Character.java)
+- [Q6: String Compression (without single counts)](src/Assignments/Assignment_5_Strings/Q6_String_String_Compression.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
