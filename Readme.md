@@ -1,6 +1,6 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 243 programs: 111 from the lectures, across 21 topics, and 132 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 245 programs: 111 from the lectures, across 21 topics, and 134 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
@@ -28,13 +28,13 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
 
-**[Assignments](#assignments)** (132 questions)
+**[Assignments](#assignments)** (134 questions)
 
 1. [Assignment 1: Patterns](#assignment-1-patterns) (15)
 2. [Assignment 2: Number Systems and Data Types](#assignment-2-number-systems-and-data-types) (20)
 3. [Assignment 3: Arrays](#assignment-3-arrays) (23)
 4. [Assignment 4: 2D Arrays and Binary Search](#assignment-4-2d-arrays-and-binary-search) (19)
-5. [Assignment 5: Strings](#assignment-5-strings) (11)
+5. [Assignment 5: Strings](#assignment-5-strings) (13)
 6. [Recursion Assignment: Single Recursion Questions](#recursion-assignment-single-recursion-questions) (42)
 7. [Assignment and LeetCode Doubt Questions](#assignment-and-leetcode-doubt-questions) (2)
 
@@ -318,6 +318,8 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 - [Q9: Form Biggest Number](src/Assignments/Assignment_5_Strings/Q9_Form_Biggest_Number.java)
 - [Q10: Remove Duplicates](src/Assignments/Assignment_5_Strings/Q10_Strings_Remove_Duplicates.java)
 - [Q11: Is Palindrome](src/Assignments/Assignment_5_Strings/Q11_String_Is_Palindrome.java)
+- [Q12: Max Frequency Character](src/Assignments/Assignment_5_Strings/Q12_String_Max_Frequency_Characters.java)
+- [Q13: Count Palindromic Substrings](src/Assignments/Assignment_5_Strings/Q13_Strings_Count_Palindromic_SubStrings.java)
 
 ### Recursion Assignment: Single Recursion Questions
 
