@@ -1,10 +1,10 @@
 # Coding Blocks Java DSA
 
-My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 245 programs: 111 from the lectures, across 21 topics, and 134 assignment questions. Lecture topics are listed in the order they were covered in the course.
+My solutions to the Coding Blocks Java DSA course, written in Java. The repository has 250 programs: 116 from the lectures, across 22 topics, and 134 assignment questions. Lecture topics are listed in the order they were covered in the course.
 
 ## Contents
 
-**[Lecture Topics](#lecture-topics)** (111 programs)
+**[Lecture Topics](#lecture-topics)** (116 programs)
 
 1. [Lecture 1: Java Fundamentals](#lecture-1-java-fundamentals) (9)
 2. [Lecture 2: Loops and Patterns](#lecture-2-loops-and-patterns) (9)
@@ -27,6 +27,7 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 19. [Wrapper Classes and ArrayLists](#wrapper-classes-and-arraylists) (3)
 20. [Recursion 1](#recursion-1) (9)
 21. [Recursion 2](#recursion-2) (3)
+22. [Recursion 3](#recursion-3) (5)
 
 **[Assignments](#assignments)** (134 questions)
 
@@ -213,6 +214,14 @@ My solutions to the Coding Blocks Java DSA course, written in Java. The reposito
 109. [N Coin Problem (Heads and Tails)](src/Recursion_2/N_Coin_Problem.java)
 110. [Nth Fibonacci Number](src/Recursion_2/Nth_Fibonacci_Number.java)
 111. [Printing Subsequences](src/Recursion_2/SubSequence_Printing.java)
+
+### Recursion 3
+
+112. [Count Subsequences](src/Recursion_3/Count_Sequence.java)
+113. [Coin Toss without Consecutive Heads](src/Recursion_3/Coin_Toss_2.java)
+114. [Board Path](src/Recursion_3/Board_Path.java)
+115. [Maze Path](src/Recursion_3/Maze_Path.java)
+116. [Generate Parentheses](src/Recursion_3/Generate_Paranthesis.java)
 
 ## Assignments
 
