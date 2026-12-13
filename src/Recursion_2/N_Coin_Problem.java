@@ -12,7 +12,7 @@ public class N_Coin_Problem {
             return;
         }
         // two choices whether the choice is Head or Tail.
-        printTossCoins(nCoinsProblem - 1, ans + "H");
-        printTossCoins(nCoinsProblem - 1, ans + "T");
+        printTossCoins(nCoinsProblem - 1, ans + "H"); // this is the first possiblity
+        printTossCoins(nCoinsProblem - 1, ans + "T"); // this is the second possiblity.
     }
 }
